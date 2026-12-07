@@ -4,8 +4,14 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemuavideo/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 05:53:55 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:22:14 -0000</lastBuildDate>
     
+            <item>
+                <title>OpenAI boss claims US government wants closer ties with AI firms over security risks</title>
+                <link>https://railfansday.github.io/artikelsemuavideo/artikel/openai-boss-claims-us-government-wants-closer-ties-with-ai-firms--763.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo/artikel/openai-boss-claims-us-government-wants-closer-ties-with-ai-firms--763.html</guid>
+                <description>OpenAI's chief executive Sam Altman has said the US government wants to oversee AI companies' work on cryptography - the practice of using codes to keep information secure. In a podcast released on Sunday, Altman remarked the work would require "a new level of closeness" between ...</description>
+            </item>
             <item>
                 <title>I let an AI agent organise my life and it became weirdly protective of me</title>
                 <link>https://railfansday.github.io/artikelsemuavideo/artikel/i-let-an-ai-agent-organise-my-life-and-it-became-weirdly-protecti-723.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuavideo/artikel/china-clamps-down-on-flood-of-vulgar-and-homogeneous-ai-microdram-465.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo/artikel/china-clamps-down-on-flood-of-vulgar-and-homogeneous-ai-microdram-465.html</guid>
                 <description>According to recent reports, regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas introduced in less than a yearThe days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be nu...</description>
-            </item>
-            <item>
-                <title>China proposes ‘emotions kill switch’ for robot companions</title>
-                <link>https://railfansday.github.io/artikelsemuavideo/artikel/china-proposes-emotions-kill-switch-for-robot-companions-463.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo/artikel/china-proposes-emotions-kill-switch-for-robot-companions-463.html</guid>
-                <description>It has been revealed that proposed upcoming rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the ...</description>
             </item>
 </channel>
 </rss>
