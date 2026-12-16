@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-15T13:49:26.720736",
-  "total_articles": 1072,
+  "generated_at": "2026-12-16T08:25:10.018350",
+  "total_articles": 1039,
   "by_category": {
-    "General": 872,
-    "Hardware & Chips": 22,
-    "Business & Policy": 102,
-    "AI & Tech": 46,
+    "General": 842,
     "Gadgets": 17,
-    "EV & Auto": 13
+    "AI & Tech": 46,
+    "Business & Policy": 100,
+    "Hardware & Chips": 22,
+    "EV & Auto": 12
   },
   "top_sources": {
-    "Theguardian": 625,
-    "Co": 397,
+    "Theguardian": 602,
+    "Co": 387,
     "CNN": 50
   }
 }
