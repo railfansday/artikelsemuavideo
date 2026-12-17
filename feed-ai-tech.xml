@@ -4,8 +4,14 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemuavideo/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 12:21:16 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:48:17 -0000</lastBuildDate>
     
+            <item>
+                <title>Industry News: HSBC prevents AI agents from accessing customer accounts</title>
+                <link>https://railfansday.github.io/artikelsemuavideo/artikel/industry-news-hsbc-prevents-ai-agents-from-accessing-customer-acc-1402.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo/artikel/industry-news-hsbc-prevents-ai-agents-from-accessing-customer-acc-1402.html</guid>
+                <description>Sources indicate that lender indicates autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technologyHSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”.The lead...</description>
+            </item>
             <item>
                 <title>Trump indicates US attitude to AI guardrails depends on China as he meets Xi at close of G20</title>
                 <link>https://railfansday.github.io/artikelsemuavideo/artikel/trump-indicates-us-attitude-to-ai-guardrails-depends-on-china-as--1276.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuavideo/artikel/breaking-flights-cancelled-across-japan-after-outage-hits-travel--892.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo/artikel/breaking-flights-cancelled-across-japan-after-outage-hits-travel--892.html</guid>
                 <description>Japan Airlines was among the carriers affected by system outages that hit airports across the country. More than 110 flights were cancelled in Japan after computer glitches with airline boarding and baggage systems caused disruption at dozens of airports. Five airlines were hit, ...</description>
-            </item>
-            <item>
-                <title>Anthropic tries to block Claude AI from being used to crack security systems</title>
-                <link>https://railfansday.github.io/artikelsemuavideo/artikel/anthropic-tries-to-block-claude-ai-from-being-used-to-crack-secur-887.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo/artikel/anthropic-tries-to-block-claude-ai-from-being-used-to-crack-secur-887.html</guid>
-                <description>Artificial intelligence (AI) giant Anthropic has revealed safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems. Anthropic and rival OpenAI have both recently warned that AI could be used to target newly disco...</description>
             </item>
 </channel>
 </rss>
